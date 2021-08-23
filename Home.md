@@ -1,5 +1,11 @@
 Bienvenido a la Wiki del Semillero108-SDRR-SDR!
 
+-----
+
+![alt text](https://raw.githubusercontent.com/JhonKyG/GNSS-SDR/Document/Images/logo-mobile-UniversidadSergioArboleda.png)
+
+-----
+
 ## Home
 
 Con el desarrollo de la inteligencia artificial las nuevas tecnologías tienden a lograr tareas más elaboradas y complejas. En el desarrollo de la radio, el Sistema de Posicionamiento Global (GPS) y en dispositivos inalámbricos no es una excepción. En el caso del GPS el ruido generado por el medio en el que se transmite pudiendo llegar aumentar negativamente la Relación entra la Señal/Ruido (SNR) provocando una alteración en los parámetros en el valor deseado.
